@@ -1,0 +1,174 @@
+/* === General Styles === */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 40px 10px;
+}
+
+main {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  width: 100%;
+  max-width: 600px;
+}
+
+/* === Heading === */
+h1 {
+  text-align: center;
+  color: #4a4a4a;
+  margin-bottom: 25px;
+  font-size: 2rem;
+}
+
+/* === Buttons === */
+.btn {
+  background-color: #6c63ff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #5848d9;
+}
+
+.large-btn {
+  display: block;
+  width: 100%;
+  font-size: 1.1rem;
+  padding: 12px 0;
+  margin: 10px 0;
+}
+
+/* === Task Form === */
+.task-form {
+  background: #f9f9f9;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  position: relative;
+}
+
+.hidden {
+  display: none;
+}
+
+.task-form-header {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.close-task-form-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.close-icon {
+  width: 30px;
+  height: 30px;
+  transition: transform 0.2s ease;
+}
+
+.close-icon:hover {
+  transform: rotate(90deg);
+}
+
+.task-form-label {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 4px;
+  font-weight: 600;
+  color: #444;
+}
+
+.form-control {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+.task-form-footer {
+  text-align: center;
+  margin-top: 15px;
+}
+
+/* === Task List === */
+#tasks-container {
+  margin-top: 25px;
+}
+
+.task {
+  background: #ffffff;
+  border-left: 6px solid #6c63ff;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.task:hover {
+  transform: scale(1.02);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.task p {
+  margin: 6px 0;
+  font-size: 1rem;
+}
+
+.task strong {
+  color: #333;
+}
+
+.task .btn {
+  margin-right: 10px;
+  background-color: #ff5959;
+}
+
+.task .btn:hover {
+  background-color: #e04e4e;
+}
+
+/* === Dialog === */
+dialog {
+  border: none;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.confirm-close-dialog-btn-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.discard-message-text {
+  font-size: 1.1rem;
+  color: #333;
+  text-align: center;
+  margin-bottom: 10px;
+}
